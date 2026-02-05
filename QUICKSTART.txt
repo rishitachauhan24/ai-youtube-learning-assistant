@@ -1,0 +1,67 @@
+╔══════════════════════════════════════════════════════════════╗
+║   🚀 QUICK START - AI YOUTUBE LEARNING ASSISTANT             ║
+╚══════════════════════════════════════════════════════════════╝
+
+📝 STEP 1: GET YOUR FREE GEMINI API KEY
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+1. Open browser and go to: https://makersuite.google.com/app/apikey
+2. Sign in with your Google account (free!)
+3. Click "Create API Key" button
+4. Copy the API key (looks like: AIzaSy...)
+
+📝 STEP 2: ADD API KEY TO .env FILE
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+1. Open the ".env" file in VS Code
+2. Find this line:
+   GEMINI_API_KEY=your_gemini_api_key_here
+   
+3. Replace with your actual key:
+   GEMINI_API_KEY=AIzaSyAaBbCcDdEeFfGgHhIiJjKkLlMmNn...
+   
+4. Save the file (Ctrl+S)
+
+📝 STEP 3: RUN THE APP
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+In terminal, run:
+   streamlit run app.py
+
+📝 STEP 4: TEST WITH A WORKING VIDEO
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+⚠️ Important: Video MUST have captions/subtitles enabled!
+
+✅ WORKING EXAMPLES (Copy & Paste):
+
+Python Tutorial:
+https://www.youtube.com/watch?v=kqtD5dpn9C8
+
+Science Explained:
+https://www.youtube.com/watch?v=yaqe1qesQ8c
+
+Any TED Talk:
+https://www.youtube.com/watch?v=8S0FDjFBj8o
+
+Khan Academy Videos:
+https://www.youtube.com/watch?v=uhxtUt_-GyM
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🎯 HOW TO KNOW IF A VIDEO HAS CAPTIONS:
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+1. Play the video on YouTube
+2. Look for CC (closed captions) button at bottom
+3. If CC button exists → Video will work ✅
+4. No CC button → Video won't work ❌
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+✨ YOU'LL GET:
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+✅ AI-Generated Summary (300-500 words)
+✅ Key Learning Points (8-12 points)
+✅ 10 Quiz Questions with Answers
+✅ Full Video Transcript
+✅ Download All Content
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Need help? Check README.md for detailed instructions!

@@ -1,0 +1,69 @@
+🎓 AI YOUTUBE LEARNING ASSISTANT - SETUP INSTRUCTIONS
+============================================================
+
+✅ STEP 1: GET YOUR FREE GEMINI API KEY
+----------------------------------------
+1. Open this link in your browser: https://makersuite.google.com/app/apikey
+2. Sign in with your Google account
+3. Click "Create API Key" button
+4. Copy the API key that appears
+
+✅ STEP 2: ADD API KEY TO .env FILE
+-----------------------------------
+1. Open the ".env" file in this project folder
+2. Replace "your_gemini_api_key_here" with your actual API key
+3. Save the file
+
+Example:
+GEMINI_API_KEY=AIzaSyAaBbCcDdEeFfGgHhIiJjKkLlMmNnOoPpQqRr
+
+✅ STEP 3: RUN THE APPLICATION
+------------------------------
+Open Terminal/PowerShell in this folder and run:
+
+    streamlit run app.py
+
+The app will open automatically in your browser!
+
+============================================================
+
+📚 HOW TO USE:
+--------------
+1. Copy any YouTube video URL (educational videos work best)
+2. Paste it in the app
+3. Click "Analyze Video"
+4. Get:
+   - 📝 AI Summary
+   - 🎯 Key Learning Points
+   - 📋 10 Quiz Questions
+   - 📄 Full Transcript
+
+============================================================
+
+🎯 EXAMPLE YOUTUBE VIDEOS TO TRY:
+----------------------------------
+- Programming tutorials
+- Science explanations
+- Math lessons
+- Any educational content with captions/subtitles enabled
+
+⚠️ NOTE: The video MUST have captions/transcripts available on YouTube
+
+============================================================
+
+🆘 TROUBLESHOOTING:
+-------------------
+❌ "Could not extract transcript"
+   → Video doesn't have captions. Try another video.
+
+❌ "API Key error"
+   → Check your .env file. Make sure API key is correct.
+
+❌ "Module not found"
+   → Run: pip install -r requirements.txt
+
+============================================================
+
+🎉 ENJOY LEARNING WITH AI!
+
+Made with ❤️ for students everywhere
