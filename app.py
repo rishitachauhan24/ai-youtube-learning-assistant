@@ -222,7 +222,7 @@ def get_transcript(video_id):
 def generate_summary(transcript):
     """Generate summary using Gemini AI"""
     try:
-        model = genai.GenerativeModel('gemini-1.5-flash-latest')
+        model = genai.GenerativeModel('gemini-2.5-flash')
         
         prompt = f"""
         You are an expert educational content analyzer. Analyze the following video transcript and provide a comprehensive summary.
@@ -247,7 +247,7 @@ def generate_summary(transcript):
 def generate_key_points(transcript):
     """Generate key learning points using Gemini AI"""
     try:
-        model = genai.GenerativeModel('gemini-1.5-flash-latest')
+        model = genai.GenerativeModel('gemini-2.5-flash')
         
         prompt = f"""
         You are an expert educational content analyzer. Extract the most important learning points from this video transcript.
@@ -277,7 +277,7 @@ def generate_key_points(transcript):
 def generate_quiz(transcript):
     """Generate exactly 10 quiz questions using Gemini AI"""
     try:
-        model = genai.GenerativeModel('gemini-1.5-flash-latest')
+        model = genai.GenerativeModel('gemini-2.5-flash')
         
         prompt = f"""
         You are an expert educational assessment creator. Create EXACTLY 10 multiple-choice quiz questions based on the video transcript.
@@ -320,38 +320,6 @@ def main():
     # Header
     st.markdown('<div class="main-header">🎓 AI YouTube Learning Assistant</div>', unsafe_allow_html=True)
     st.markdown('<div class="sub-header">Transform any YouTube video into a complete learning package with AI-powered summaries, key points, and quizzes!</div>', unsafe_allow_html=True)
-    
-    # Sidebar
-    with st.sidebar:
-        st.image("https://img.icons8.com/color/200/youtube-play.png", width=150)
-        st.markdown("### 📚 About This Tool")
-        st.info("""
-        This AI-powered system helps you learn faster by:
-        
-        ✅ Extracting video transcripts automatically
-        
-        ✅ Generating comprehensive summaries
-        
-        ✅ Highlighting key learning points
-        
-        ✅ Creating 10 quiz questions for self-assessment
-        
-        Perfect for students, educators, and lifelong learners!
-        """)
-        
-        st.markdown("### 🔑 How to Use")
-        st.markdown("""
-        1. Enter YouTube video URL
-        2. Click 'Analyze Video'
-        3. Get instant summary, key points, and quiz
-        4. Learn efficiently!
-        """)
-        
-        st.markdown("---")
-        st.markdown("**Powered by:**")
-        st.markdown("• Google Gemini AI")
-        st.markdown("• YouTube Transcript API")
-        st.markdown("• Streamlit")
     
     # Main content
     st.markdown("---")
